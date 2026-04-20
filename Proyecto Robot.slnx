@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Proyecto Robot.vcxproj" Id="83c0c658-b635-4c11-b791-3fd511194258" />
+</Solution>
